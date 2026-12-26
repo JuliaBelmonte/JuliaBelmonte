@@ -21,7 +21,7 @@ I have prior experience in differential mRNA expression analysis (CLC Genomics W
 
 ---
 
-### Core focus & tools
+### Core focus & Tools
 - Genomics, transcriptomics, protein structure modeling & molecular docking, PPI networks, clinical/wearable data workflows.
 
 - Python, Linux (WSL), Cytoscape (STRING, MCODE, and cytoHubba), CLC Genomics Workbench, AlphaFold, DockThor.
